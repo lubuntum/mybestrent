@@ -5,6 +5,7 @@ import styles from "./apartament.module.css"
 import {MapComponent} from "../location/MapComponent.tsx"
 import {Location} from "../../../types/location"
 import { Button } from "../../ui/button/Button.jsx"
+import { YandexMapComponent } from "../location/YandexMapComponent.tsx"
 
 export const ApartamentPage = () => {
     const navigate = useNavigate()
@@ -134,7 +135,7 @@ export const ApartamentPage = () => {
                 <section>
                     <h3>Расположение</h3>
                     <p>{apartment.address}</p>
-                    {roomLocation && <MapComponent locations={[roomLocation]} center={[roomLocation.lat, roomLocation.lng]} />}
+                    {roomLocation && <YandexMapComponent coordinates={[roomLocation.lat, roomLocation.lng]} />}
                 </section>
                 <section>
                     <h3>Описание</h3>
