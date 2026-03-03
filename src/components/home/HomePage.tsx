@@ -1,8 +1,14 @@
 import styles from "./home.module.css"
-import {apartments} from "../../data/apartments.ts"
+import apartmentsData  from "../../data/apartaments.json"
+import {Apartment} from "../../types/apartment.ts"
 import { ApartmentCard } from "../apartament/card/ApartmentCard.tsx"
 import { AmenitiestCard } from "./amenitiest/AmenitiestCard.jsx"
+import { useEffect, useState } from "react"
 export const HomePage = () => {
+    const [apartments, setApartments] = useState<Apartment[]>([])
+    useEffect(()=>{
+        setApartments(apartmentsData as Apartment[])
+    }, [])
     return (
         <>
         

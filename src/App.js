@@ -1,6 +1,6 @@
 import './App.css';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router';
-import { HomePage } from './components/home/HomePage';
+import { HomePage } from './components/home/HomePage.tsx';
 import { ApartamentPage } from './components/apartament/details/ApartamentPage.tsx';
 import { DocumentsPage } from './components/documents/DocumentsPage.jsx';
 import { Header } from './components/header/Header.jsx';

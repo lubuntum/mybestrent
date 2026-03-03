@@ -31,6 +31,9 @@ export const DocumentsPage = () => {
                     📄 Скачать акт.pdf
                   </a>
                 </div>
+                <div className={styles.documentCard}>
+                  <h3>Чек от ИП</h3>
+                </div>
 
               </div>
             </section>
