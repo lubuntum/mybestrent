@@ -111,7 +111,7 @@ export const ApartamentPage = () => {
                         <div className={styles["about-room-container"]}>
                             <ul>
                                 <li>Площадь комнаты: <span className={styles["highlight"]}> {apartment.square}м² </span> </li>
-                                <li>Комнат в квартире: {apartment.totalRoom}</li>
+                                <li>Комнат в номере: {apartment.totalRoom}</li>
                                 <li>Расположение: {apartment.address}</li>
                                 <li>Этаж: {apartment.floor}</li>
                             </ul>

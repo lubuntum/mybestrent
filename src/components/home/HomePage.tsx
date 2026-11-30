@@ -19,7 +19,7 @@ export const HomePage = () => {
                  
                 <section className={styles["featured-rooms"]}>
                     <div className={styles["section-title"]}>
-                        <h2>Доступные комнаты</h2>
+                        <h2>Доступные номера</h2>
                     </div>
                     <div className={styles["rooms-grid"]}>
                         {apartments.map(room => (

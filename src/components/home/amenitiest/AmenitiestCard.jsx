@@ -5,7 +5,7 @@ export const AmenitiestCard =  () =>  {
   return (
     <div className={styles.amenitiesCard}>
       <div className={styles.cardHeader}>
-        <h2>Что вас ждет в наших квартирах?</h2>
+        <h2>Что предлагает наша гостиница?</h2>
         <p className={styles.subtitle}>Комфорт и забота о каждом госте</p>
       </div>
 

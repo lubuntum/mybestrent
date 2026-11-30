@@ -8,7 +8,7 @@ export const Footer = ({footerRef}) => {
         <div className="container" ref={footerRef}>
             <div className={styles["footer-container"]}>
                 <div className={styles["footer-section"]}>
-                    <h3>Аренда квартир</h3>
+                    <h3>Оформление номеров</h3>
                     <p>Сайт помогающий вам найти лучшее</p>
                 </div>
                 <div className={styles["footer-section"]}>
