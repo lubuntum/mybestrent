@@ -1,44 +1,94 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/house-logo.jpg" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#2c3e50" />
+    <link rel="icon" href="%PUBLIC_URL%/house-logo.jpg" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/house-logo.jpg" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <title>Гостиница «Черногорская» — бронирование номеров в Черногорске</title>
+
     <meta
       name="description"
-      content="Посуточная аренда квартир в Черногорске"
+      content="Гостиница «Черногорская» в центре Черногорска, ул. Генерала Тихонова, 11Б. Уютные номера с кухней, свежим бельём и Wi-Fi. Бронирование по телефону: 8 (993) 033-83-50."
     />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/house-logo.jpg" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+    <meta
+      name="keywords"
+      content="гостиница Черногорск, гостиница Черногорская, номера Черногорск, бронирование номеров Черногорск, гостиница на Тихонова 11Б, проживание в Черногорске"
+    />
+    <meta name="robots" content="index, follow" />
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>Аренда квартир</title>
-    <meta name="keywords" content="квартиры, аренда, Черногорск, посуточно, недорого, проживание, жилье, гостинница" />
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:site_name" content="Гостиница «Черногорская»" />
+    <meta property="og:title" content="Гостиница «Черногорская» — бронирование номеров в Черногорске" />
+    <meta property="og:description" content="Уютные номера с кухней и свежим бельём. г. Черногорск, ул. Генерала Тихонова, 11Б. Бронирование: 8 (993) 033-83-50." />
+    <meta property="og:url" content="https://posutochnochernogorsk.ru/" />
+    <meta property="og:image" content="https://posutochnochernogorsk.ru/banner.jpg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Гостиница «Черногорская» — бронирование номеров" />
+    <meta name="twitter:description" content="Уютные номера в центре Черногорска." />
+    <meta name="twitter:image" content="https://posutochnochernogorsk.ru/banner.jpg" />
+
+    <!-- Structured Data: LodgingBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LodgingBusiness",
+      "name": "Гостиница «Черногорская»",
+      "alternateName": "Свободно",
+      "description": "Уютная гостиница в центре Черногорска с комфортными номерами и полностью оборудованной кухней.",
+      "url": "https://posutochnochernogorsk.ru/",
+      "image": "https://posutochnochernogorsk.ru/banner.jpg",
+      "telephone": "+7-993-033-83-50",
+      "priceRange": "₽₽",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Генерала Тихонова, 11Б",
+        "addressLocality": "Черногорск",
+        "addressRegion": "Республика Хакасия",
+        "addressCountry": "RU"
+      },
+      "openingHours": "Mo-Su 08:00-02:00",
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Wi-Fi", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Кухня", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Smart TV", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Стиральная машина", "value": true }
+      ]
+    }
+    </script>
+
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){
+            m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+            m[i].l=1*new Date();
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+        })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114643085', 'ym');
+
+        ym(114643085, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/114643085" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <noscript>
+      <div style="padding: 40px 20px; font-family: sans-serif; text-align: center;">
+        <h1>Гостиница «Черногорская»</h1>
+        <p>Для работы сайта включите JavaScript в настройках браузера.</p>
+        <p>Забронировать номер по телефону:</p>
+        <p><a href="tel:+79930338350">8 (993) 033-83-50</a> — Марина</p>
+        <p><a href="tel:+79020149600">8 (902) 014-96-00</a> — Дмитрий</p>
+        <p>Адрес: г. Черногорск, ул. Генерала Тихонова, 11Б</p>
+      </div>
+    </noscript>
     <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
-
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
-
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
   </body>
 </html>

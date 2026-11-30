@@ -7,6 +7,7 @@ import { Header } from './components/header/Header.jsx';
 import { Footer } from './components/footer/Footer.jsx';
 import { useRef } from 'react';
 import { ApartmentsList } from './components/apartament/ApartmentsList.tsx';
+import { Metrika } from './components/Metrica.jsx';
 
 function App() {
   const footerRef = useRef(null)
@@ -16,6 +17,7 @@ function App() {
   }
   return (
     <BrowserRouter>
+      <Metrika />
       <Header scrollToFooter = {scrollToFooter}/>
       <Routes>
         <Route path='/*' element = {<Navigate to={"/"} replace/>} />
