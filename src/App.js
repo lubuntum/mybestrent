@@ -6,6 +6,7 @@ import { DocumentsPage } from './components/documents/DocumentsPage.jsx';
 import { Header } from './components/header/Header.jsx';
 import { Footer } from './components/footer/Footer.jsx';
 import { useRef } from 'react';
+import { ApartmentsList } from './components/apartament/ApartmentsList.tsx';
 
 function App() {
   const footerRef = useRef(null)
@@ -18,6 +19,7 @@ function App() {
       <Header scrollToFooter = {scrollToFooter}/>
       <Routes>
         <Route path='/*' element = {<Navigate to={"/"} replace/>} />
+        <Route path='/apartments' element = {<ApartmentsList/>} />
         <Route path='/' element = {<HomePage/>} />
         <Route path='/apartament' element = {<ApartamentPage />} />
         <Route path='/documents' element = {<DocumentsPage />} />

@@ -3,5 +3,6 @@ export const ROUTES = {
     HOME : '/',
     APARTAMENT : '/apartament',
     ABOUT: '/about',
-    DOCUMENT: '/documents'
+    DOCUMENT: '/documents',
+    APARTMENTS : '/apartments'
 }

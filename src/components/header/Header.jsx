@@ -6,14 +6,16 @@ export const Header = ({scrollToFooter}) => {
     return (<>
         <header>
         <div class={`container ${styles['header-container']}`}>
-            <div class={styles.logo}>
-                <i class="fas fa-home"></i>Свободно<span>Черногорск</span>
+            <div onClick={() => navigate('/')} class={styles.logo}>
+                <i  class="fas fa-home"></i>Гостиница<span>Черногорская</span>
             </div>
             <nav>
                 <ul>
-                    <li onClick={()=>{navigate(ROUTES.HOME)}}>Главная</li>
-                    <li onClick={() => {navigate(ROUTES.DOCUMENT)}}>Документы</li>
+                    <li onClick={()=> navigate(ROUTES.HOME)}>Главная</li>
+                    <li onClick={() => navigate(ROUTES.APARTMENTS)}>Номера</li>
+                    <li onClick={() => navigate(ROUTES.DOCUMENT)}>Документы</li>
                     <li onClick={scrollToFooter}>Контакты</li>
+                    
                 </ul>
             </nav>
         </div>
