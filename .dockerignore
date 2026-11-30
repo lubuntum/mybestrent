@@ -1,0 +1,12 @@
+cat > ~/mybestrent/.dockerignore <<'EOF'
+node_modules
+build
+.git
+.gitignore
+.env
+.env.*
+*.log
+.DS_Store
+coverage
+README.md
+EOF
