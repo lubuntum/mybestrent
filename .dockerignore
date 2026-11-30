@@ -1,12 +1,20 @@
-cat > ~/mybestrent/.dockerignore <<'EOF'
-node_modules
-build
 .git
 .gitignore
-.env
-.env.*
-*.log
+node_modules
+npm-debug.log
+build
 .DS_Store
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.md
+.vscode
+.idea
 coverage
+.gitlab-ci.yml
+.travis.yml
+docker-compose*.yml
+Dockerfile*
 README.md
-EOF
