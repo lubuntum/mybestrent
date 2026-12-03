@@ -1,6 +1,6 @@
 
 .room-card {
-    background: white;
+    background: var(--color-surface);
     border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
@@ -13,11 +13,11 @@
 
 .room-image-container {
     height: 200px;
-    background: #4a6fa5;
+    background: var(--color-primary);
     display: flex;
     align-items: center;
     justify-content: center;
-    color: white;
+    color: var(--color-surface);
     font-weight: bold;
 }
 .room-image-container img {
@@ -34,7 +34,7 @@
 }
 .room-price {
     font-size: 1.5rem;
-    color: #ff7e5f;
+    color: var(--color-accent);
     font-weight: bold;
     margin: 10px 0;
 }
