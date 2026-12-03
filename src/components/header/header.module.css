@@ -30,21 +30,41 @@ nav ul {
 }
 nav ul li {
     margin-left: 25px;
-    color: white;
     text-decoration: none;
     font-weight: 500;
     transition: color 0.3s;
     cursor: pointer;
 }
-nav ul li a {
-    
+
+nav .burger-bar {
+    display: none;
 }
 .auth-buttons{
     display: flex;
     gap: 15px;
 }
 @media (max-width: 768px) {
-    .logo {
+
+    nav ul {
         display: none;
+        position: absolute;
+        top: 100%;
+        right: 15%;
+        min-width: 180px;
+        flex-direction: column;
+        background-color: var(--color-surface);
+        color: var(--color-text);
+        padding: 8px 0;
+        border-bottom-left-radius: var(--radius-sm);
+        border-bottom-right-radius: var(--radius-sm);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        z-index: 1000;
     }
+    nav ul.open {
+        display: flex;
+    }
+    nav .burger-bar {
+        display: block;
+    }
+
 }
