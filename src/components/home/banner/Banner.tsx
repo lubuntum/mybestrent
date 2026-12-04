@@ -28,7 +28,7 @@ export const Banner = () => {
                             Аренда номеров в Черногорске
                         </h1>
                         <p className="banner-subtitle">
-                            Уютная гостинница в центре города - комфортные номера
+                            Уютная гостиница в центре города - комфортные номера
                             с полностью оборудованной кухней и свежим бельем
                         </p>
                         <ul className="banner-highlights">
@@ -36,7 +36,7 @@ export const Banner = () => {
                                 Аренда <strong>от 2000 ₽</strong> за сутки
                             </li>
                             <li>
-                                Бронирование номеров <strong>без комиссии и площадок</strong>
+                                Бронирование номеров <strong>без комиссии площадок</strong>
                             </li>
                         </ul>
                         <div className="banner-pills">
