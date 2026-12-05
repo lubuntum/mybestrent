@@ -15,7 +15,7 @@ export const Banner = () => {
                 <div className="banner">
                     <img 
                         className="banner-bg"
-                        src="/banner.jpg" 
+                        src="/banner.webp" 
                         alt="Гостиница в Черногорске"
                         loading="eager"
                         fetchPriority="high" />

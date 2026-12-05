@@ -58,7 +58,9 @@
   font-size: 2rem;
   flex-shrink: 0;
 }
-
+.amenityText {
+  width: 100%;
+}
 .amenityText h4 {
   margin: 0 0 0.5rem 0;
   color: #2c3e50;
@@ -161,7 +163,6 @@
 /* Responsive Design */
 @media (max-width: 768px) {
   .amenitiesCard {
-    margin: 1rem;
     border-radius: 12px;
   }
   
