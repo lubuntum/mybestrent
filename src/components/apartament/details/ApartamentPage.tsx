@@ -121,9 +121,9 @@ export const ApartamentPage = () => {
                     <section>
                         <h3>Дополнительно</h3>
                         <div className={styles["about-room-container"]}>
-                            <ul>
-                                {apartment.features.map(feature => (
-                                    <li>{feature}</li>
+                            <ul className={styles.tablets}>
+                                {apartment.features.map((feature, i) => (
+                                    <li key={i} className={styles.tablet}>{feature}</li>
                                 ))}
                             </ul>
                         </div>
